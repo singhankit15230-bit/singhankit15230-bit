@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on the vulnerability scanner and penetrations testing <br>I'm looking to collaborate on new startup and required companies <br>I'm looking for help with the required organization <br>I'm currently learning cybersecurity<br>
+I'm currently working on the projects of vulnerability scanner and penetrations testing <br>I'm looking to collaborate on new startup and required companies <br>I'm looking for help with the required organization <br>I'm currently learning cybersecurity<br>
 
 
 ## 🌐 Socials:
